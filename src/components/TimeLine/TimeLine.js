@@ -46,7 +46,7 @@ const Timeline = () => {
     <Section id="about">
       <SectionTitle>About Me</SectionTitle>
       <SectionText>
-      "Passionate about software development, I have experience in Java, PHP, and JavaScript. My goal is to continuously improve my skills, create efficient applications, and contribute to impactful projects."
+      Passionné de développement logiciel, j'ai de l'expérience en Java, PHP et JavaScript. Mon objectif est de me perfectionner continuellement, de créer des applications performantes et de contribuer à des projets percutants.
       </SectionText>
       <CarouselContainer ref={carouselRef} onScroll={handleScroll}>
         <>

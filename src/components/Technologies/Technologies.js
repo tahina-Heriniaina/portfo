@@ -8,8 +8,7 @@ const Technologies = () =>  (
     <SectionDivider divider />
     <SectionTitle>Technologies</SectionTitle>
     <SectionText>
-      I've worked with a range a technologies in the web development world.
-      From Back-end To Design
+      J'ai travaillé avec diverses technologies du développement web, du back-end à la conception.
     </SectionText>
     <List>
       <ListItem>
@@ -19,7 +18,7 @@ const Technologies = () =>  (
         <ListContainer>
           <ListTitle>Front-End</ListTitle>
           <ListParagraph>
-            Experience with <br />
+            Experience avec <br />
             React.js <br />
             Material <br />
             Laravel
@@ -34,8 +33,8 @@ const Technologies = () =>  (
         <ListContainer>
           <ListTitle>Back-End</ListTitle>
           <ListParagraph>
-            Experience with <br />
-            Node and Databases <br />
+            Experience avec <br />
+            Node and bases de donnees <br />
             Java <br />
             Php
           </ListParagraph>
@@ -48,8 +47,8 @@ const Technologies = () =>  (
         <ListContainer>
           <ListTitle>UI/UX</ListTitle>
           <ListParagraph>
-            Experience with <br />
-            tools like Figma
+            Experience avec <br />
+            des outils comme Figma
           </ListParagraph>
         </ListContainer>
       </ListItem>
