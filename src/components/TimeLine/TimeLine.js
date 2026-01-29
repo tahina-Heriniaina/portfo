@@ -44,9 +44,9 @@ const Timeline = () => {
 
   return (
     <Section id="about">
-      <SectionTitle>About Me</SectionTitle>
+      <SectionTitle>A propos de moi </SectionTitle>
       <SectionText>
-      Passionné de développement logiciel, j'ai de l'expérience en Java, PHP et JavaScript. Mon objectif est de me perfectionner continuellement, de créer des applications performantes et de contribuer à des projets percutants.
+      Passionné de développement logiciel, j'ai de l'expérience en Java, PHP , JavaScript et Typescript. Mon objectif est de me perfectionner continuellement, de créer des applications performantes et de contribuer à des projets percutants.
       </SectionText>
       <CarouselContainer ref={carouselRef} onScroll={handleScroll}>
         <>

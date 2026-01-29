@@ -35,6 +35,15 @@ export const projects = [
     visit: 'https://google.com',
     id: 3,
   },
+  {
+    title: 'Stage Chez Rapide App , Rapide Rent',
+    description: " Ce projet est une application web et mobile de location de voitures, développée avec React TypeScript pour le frontend, NestJS pour le backend et Expo Go pour la version mobile.Elle permet aux utilisateurs de réserver des véhicules en ligne, d’effectuer des paiements sécurisés, de consulter l’historique de leurs locations, et de gérer leurs réservations de manière simple et intuitive..",
+    image: '/images/6.jpeg',
+    tags: ['React', 'React Native', 'NestJS'],
+    source: 'https://google.com',
+    visit: 'https://google.com',
+    id: 4,
+  },
 ];
 
 export const TimeLineData = [

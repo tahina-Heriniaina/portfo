@@ -20,7 +20,9 @@ const Technologies = () =>  (
           <ListParagraph>
             Experience avec <br />
             React.js <br />
+            React Native <br />
             Material <br />
+            Taiwlind <br />
             Laravel
 
           </ListParagraph>
@@ -35,6 +37,7 @@ const Technologies = () =>  (
           <ListParagraph>
             Experience avec <br />
             Node and bases de donnees <br />
+            NestJS <br />
             Java <br />
             Php
           </ListParagraph>
