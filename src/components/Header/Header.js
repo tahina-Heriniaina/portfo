@@ -32,7 +32,7 @@ const Header = () =>  (
       </li>        
     </Div2>
       <Div3>
-        <SocialIcons href="https://github.com/dashboard">
+        <SocialIcons href="https://github.com/tahina-Heriniaina">
           <AiFillGithub size="3rem" />
         </SocialIcons>
         <SocialIcons href="https://www.linkedin.com/in/tahina-heriniaina-23073729a/">
