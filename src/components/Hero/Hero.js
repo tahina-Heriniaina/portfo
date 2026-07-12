@@ -35,13 +35,13 @@ const Hero = (props) => (
     {/* Partie droite = Image */}
     <div style={{ flex: 1, display: 'flex', justifyContent: 'flex-end' }}>
       <img 
-        src="/images/5.jpg" 
+        src="/images/5.png" 
         alt="Photo de profil"
         style={{
-          width: "420px",      // 👉 taille agrandie
+          width: "420px",      //  taille agrandie
           height: "420px", 
           objectFit: "cover",
-          borderRadius: "20px" // 👉 carré arrondi (mets 50% pour cercle)
+          borderRadius: "20px" //  carré arrondi (mets 50% pour cercle)
         }}
       />
     </div>
